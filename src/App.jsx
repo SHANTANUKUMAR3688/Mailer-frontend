@@ -18,7 +18,7 @@ function App() {
         try {
 
             const response = await axios.post(
-                "http://localhost:5000/api/email/send-email",
+                "https://mailer-backend-t6sj.onrender.com/api/email/send-email",
                 {
                     recipientEmail: email
                 }
